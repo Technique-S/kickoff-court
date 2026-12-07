@@ -1,0 +1,10 @@
+{
+  "name": "kickoff-court",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A two-team arcade soccer match: SCORCH against TIDELINE, 90 seconds, keyboard and mouse.",
+  "scripts": {
+    "start": "node serve.ts"
+  }
+}
